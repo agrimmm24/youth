@@ -1,0 +1,20 @@
+import React, { useEffect, useRef } from 'react'
+import { useStore } from '../store.js'
+import MessageBubble from './MessageBubble.jsx'
+
+export default function ChatWindow(){
+  const messages = useStore(s => s.messages)
+  const ref = useRef(null)
+
+  useEffect(() => {
+    ref.current?.scrollTo({ top: ref.current.scrollHeight, behavior: 'smooth' })
+  }, [messages])
+
+  return (
+    <div ref={ref} className="h-[48vh] sm:h-[55vh] overflow-y-auto space-y-3 p-2" aria-live="polite" aria-label="Chat transcript">
+      {messages.map(m => (
+        <MessageBubble key={m.id} {...m} />
+      ))}
+    </div>
+  )
+}
