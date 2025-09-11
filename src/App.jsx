@@ -3,7 +3,6 @@ import { useStore } from './store'
 import { cn } from './utils'
 import ChatWindow from './components/ChatWindow.jsx'
 import Composer from './components/Composer.jsx'
-import ThemeSwitcher from './components/ThemeSwitcher.jsx'
 import GamificationHUD from './components/GamificationHUD.jsx'
 import QuizWidget from './components/QuizWidget.jsx'
 import BreathWidget from './components/BreathWidget.jsx'
@@ -25,7 +24,6 @@ export default function App() {
         <header className="flex items-center justify-between gap-3 mb-4">
           <h1 className="text-2xl font-bold">Navi • Youth Chatbot</h1>
           <div className="flex items-center gap-2">
-            <ThemeSwitcher/>
             <SettingsPanel/>
           </div>
         </header>

@@ -41,7 +41,7 @@ const api = {
 }
 
 export const useStore = create((set, get) => ({
-  theme: 'bubble', // 'bubble' | 'dark' | 'light'
+  theme: 'dark', // force dark theme by default
   user: { name: 'You', avatar: 'smile', id: 'user_' + Date.now() },
   bot: { name: 'Navi', avatar: 'spark' },
   messages: [
