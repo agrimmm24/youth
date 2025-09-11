@@ -11,7 +11,7 @@ export default function ChatWindow(){
   }, [messages])
 
   return (
-    <div ref={ref} className="h-[48vh] sm:h-[55vh] overflow-y-auto space-y-3 p-2" aria-live="polite" aria-label="Chat transcript">
+    <div ref={ref} className="h-[54vh] sm:h-[60vh] md:h-[65vh] overflow-y-auto space-y-3 p-2" aria-live="polite" aria-label="Chat transcript">
       {messages.map(m => (
         <MessageBubble key={m.id} {...m} />
       ))}

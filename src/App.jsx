@@ -21,16 +21,16 @@ export default function App() {
   return (
     <div className={cn('min-h-screen transition-colors', theme === 'dark' ? 'bg-zinc-900 text-zinc-100' : theme === 'light' ? 'bg-zinc-50 text-zinc-900' : 'bg-gradient-to-br from-brand-50 via-white to-brand-100')}>
       <div className="max-w-5xl mx-auto p-4 sm:p-6">
-        <header className="flex items-center justify-between gap-3 mb-4">
-          <h1 className="text-2xl font-bold">Navi • Youth Chatbot</h1>
-          <div className="flex items-center gap-2">
+        <header className="flex items-center justify-between gap-3 mb-4 flex-wrap">
+          <h1 className="text-xl sm:text-2xl font-bold">Navi • Youth Chatbot</h1>
+          <div className="flex items-center gap-2 w-full sm:w-auto justify-end">
             <SettingsPanel/>
           </div>
         </header>
 
         <GamificationHUD/>
 
-        <main className="grid lg:grid-cols-3 gap-4 items-start">
+        <main className="grid lg:grid-cols-3 gap-3 sm:gap-4 items-start">
           <section className="lg:col-span-2 glass rounded-xl shadow-soft p-3 sm:p-4">
             <ChatWindow/>
             <Composer/>
